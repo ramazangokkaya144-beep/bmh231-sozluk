@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "terim": "TLS",
+    "ingilizce": "Transport Layer Security",
+    "hafta": 3,
+    "tanim": "İnternet üzerinden gönderilen verileri şifreleyerek istemci ile sunucu arasındaki iletişimin güvenli olmasını sağlayan protokoldür.",
+    "ornek": "Bir web sitesine HTTPS ile bağlandığında, bağlantının güvenliğini TLS sağlar."
+  },
+  {
+    "id": 2,
+    "terim": "HTTP",
+    "ingilizce": "HyperText Transfer Protocol",
+    "hafta": 3,
+    "tanim": "Web tarayıcısı ile web sunucusu arasında istek ve yanıtların iletilmesini sağlayan iletişim protokolüdür.",
+    "ornek": "Tarayıcıda bir sayfayı açtığında, tarayıcı sunucuya HTTP isteği gönderir."
+  },
+  {
+    "id": 3,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "Alan adlarını bilgisayarların kullandığı IP adreslerine çeviren sistemdir.",
+    "ornek": "google.com yazdığında DNS, bu alan adının hangi IP adresine karşılık geldiğini bulur."
+  },
+  {
+    "id": 4,
+    "terim": "Git",
+    "ingilizce": "Git",
+    "hafta": 4,
+    "tanim": "Kod değişikliklerini takip etmeyi ve proje geçmişini yönetmeyi sağlayan dağıtık sürüm kontrol sistemidir.",
+    "ornek": "Bir program üzerinde çalışırken Git ile yaptığın değişiklikleri kaydedip önceki sürümlere dönebilirsin."
+  },
+  {
+    "id": 5,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Git deposundaki seçilmiş değişikliklerin açıklama içeren bir kayıt olarak kaydedilmesidir.",
+    "ornek": "Yeni bir giriş ekranı ekledikten sonra `git commit -m \"Giriş ekranı eklendi\"` komutuyla değişikliği kaydedebilirsin."
+  },
+  {
+    "id": 6,
+    "terim": "Depo",
+    "ingilizce": "Repository",
+    "hafta": 4,
+    "tanim": "Bir projenin dosyalarını ve Git tarafından tutulan değişiklik geçmişini içeren alandır.",
+    "ornek": "Bir web projesinin kaynak kodları ve commit geçmişi aynı Git deposunda bulunabilir."
+  },
+  {
+    "id": 7,
+    "terim": "Flexbox",
+    "ingilizce": "Flexible Box Layout",
+    "hafta": 5,
+    "tanim": "CSS'te öğeleri bir satır veya sütun boyunca hizalamayı ve aralarında esnek boşluk bırakmayı sağlayan yerleşim yöntemidir.",
+    "ornek": "`display: flex; justify-content: center;` koduyla kapsayıcı içindeki öğeleri yatay eksende ortalayabilirsin."
+  },
+  {
+    "id": 8,
+    "terim": "HTML",
+    "ingilizce": "HyperText Markup Language",
+    "hafta": 5,
+    "tanim": "Web sayfalarının başlık, paragraf, bağlantı ve görsel gibi içeriklerinin yapısını tanımlamak için kullanılan işaretleme dilidir.",
+    "ornek": "`<h1>Merhaba</h1>` kodu sayfada birinci düzey başlık oluşturur."
+  },
+  {
+    "id": 9,
+    "terim": "Semantik etiket",
+    "ingilizce": "Semantic element",
+    "hafta": 5,
+    "tanim": "İçeriğin anlamını ve sayfadaki görevini açıklayan HTML etiketidir.",
+    "ornek": "`<header>`, `<nav>`, `<main>` ve `<footer>` etiketleri sayfanın bölümlerini anlamlı biçimde belirtir."
+  },
+  {
+    "id": 10,
+    "terim": "forEach",
+    "ingilizce": "forEach",
+    "hafta": 6,
+    "tanim": "JavaScript'te bir dizinin her elemanı için belirlenen fonksiyonu sırayla çalıştıran dizi metodudur.",
+    "ornek": "`[1, 2, 3].forEach(sayi => console.log(sayi));` kodu 1, 2 ve 3 değerlerini sırayla yazdırır."
+  },
+  {
+    "id": 11,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 6,
+    "tanim": "Tarayıcının HTML belgesini JavaScript ile erişilebilen ve değiştirilebilen nesnelerden oluşan bir ağaç yapısı olarak temsil etmesidir.",
+    "ornek": "`document.querySelector('h1').textContent = 'Merhaba';` koduyla sayfadaki ilk h1 başlığının metnini değiştirebilirsin."
+  },
+  {
+    "id": 12,
+    "terim": "Fetch API",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "JavaScript'te ağ üzerinden kaynaklara istek göndermek ve sunucudan yanıt almak için kullanılan arayüzdür.",
+    "ornek": "`fetch('/api/urunler')` ifadesi belirtilen adrese istek gönderir."
+  },
+  {
+    "id": 13,
+    "terim": "async",
+    "ingilizce": "Asynchronous function",
+    "hafta": 7,
+    "tanim": "JavaScript'te bir fonksiyonun Promise döndürmesini sağlayan ve fonksiyon içinde await kullanılmasına izin veren anahtar kelimedir.",
+    "ornek": "`async function veriGetir() { const yanit = await fetch('/api'); }` kodunda yanıt beklenirken işlem asenkron yürütülür."
+  },
+  {
+    "id": 14,
+    "terim": "Framework",
+    "ingilizce": "Framework",
+    "hafta": 9,
+    "tanim": "Yazılım geliştirirken belirli bir yapıyı ve hazır araçları sunarak uygulama geliştirme sürecini kolaylaştıran yazılım çatısıdır.",
+    "ornek": "Angular, web uygulamaları geliştirmek için kullanılan bir framework örneğidir."
+  },
+  {
+    "id": 15,
+    "terim": "React",
+    "ingilizce": "React",
+    "hafta": 9,
+    "tanim": "Kullanıcı arayüzleri oluşturmak için kullanılan, bileşen tabanlı bir JavaScript kütüphanesidir.",
+    "ornek": "Bir alışveriş sitesindeki ürün kartını React bileşeni olarak oluşturup farklı ürünler için tekrar kullanabilirsin."
+  }
+]
