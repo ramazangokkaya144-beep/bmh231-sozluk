@@ -118,5 +118,85 @@
     "hafta": 9,
     "tanim": "Kullanıcı arayüzleri oluşturmak için kullanılan, bileşen tabanlı bir JavaScript kütüphanesidir.",
     "ornek": "Bir alışveriş sitesindeki ürün kartını React bileşeni olarak oluşturup farklı ürünler için tekrar kullanabilirsin."
+  },
+  {
+    "id": 16,
+    "terim": "SSR",
+    "ingilizce": "Server-Side Rendering",
+    "hafta": 10,
+    "tanim": "HTML her istekte sunucuda üretilir.",
+    "ornek": "Kullanıcı sayfayı açınca sunucu güncel veriyi çekip HTML'i o an üretir."
+  },
+  {
+    "id": 17,
+    "terim": "SSG",
+    "ingilizce": "Static Site Generation",
+    "hafta": 10,
+    "tanim": "HTML sayfaları derleme (build) sırasında önceden üretilir.",
+    "ornek": "Site build alınırken sayfalar hazır HTML olarak üretilir, herkese aynı gelir."
+  },
+  {
+    "id": 18,
+    "terim": "Hydration",
+    "ingilizce": "Hydration",
+    "hafta": 10,
+    "tanim": "Sunucudan gelen statik HTML'e tarayıcıda JS işlevlerinin bağlanmasıdır.",
+    "ornek": "Sayfa ekrana gelir, sonra JS bağlanır ve butonlar çalışmaya başlar."
+  },
+  {
+    "id": 19,
+    "terim": "Middleware",
+    "ingilizce": "Middleware",
+    "hafta": 11,
+    "tanim": "İstek ile yanıt arasında çalışan ara katmandır.",
+    "ornek": "Gelen istekte önce token kontrolü yapılır, geçerse asıl rotaya geçer."
+  },
+  {
+    "id": 20,
+    "terim": "ORM",
+    "ingilizce": "Object-Relational Mapping",
+    "hafta": 11,
+    "tanim": "Veritabanı tablolarını kod nesneleriyle yönetme yöntemidir.",
+    "ornek": "SQL yazmak yerine Kullanici.findAll() gibi metotlarla veriye erişilir."
+  },
+  {
+    "id": 21,
+    "terim": "MVC",
+    "ingilizce": "Model-View-Controller",
+    "hafta": 11,
+    "tanim": "Uygulamayı veri/iş mantığı (Model), arayüz (View) ve kontrol (Controller) olarak ayırma düzenidir.",
+    "ornek": "İsteği Controller alır, veriyi Model getirir, ekranı View çizer."
+  },
+  {
+    "id": 22,
+    "terim": "ISR",
+    "ingilizce": "Incremental Static Regeneration",
+    "hafta": 10,
+    "tanim": "Önceden statik üretilen sayfanın belirli süre sonra arka planda güncellenmesidir.",
+    "ornek": "Haber sitesinin ana sayfası statik durur, 60 saniyede bir arka planda yenilenir."
+  },
+  {
+    "id": 23,
+    "terim": "Next.js",
+    "ingilizce": "Next.js",
+    "hafta": 10,
+    "tanim": "SSR, SSG ve ISR destekleyen React tabanlı web çatısıdır.",
+    "ornek": "React üstünde sayfa yönlendirme ve SSR/SSG işlerini tek çatıda toplarsın."
+  },
+  {
+    "id": 24,
+    "terim": "Express",
+    "ingilizce": "Express.js",
+    "hafta": 11,
+    "tanim": "Node.js üzerinde çalışan minimal bir çatıdır.",
+    "ornek": "app.get('/users', ...) ile hızlıca API ucu açarsın."
+  },
+  {
+    "id": 25,
+    "terim": "Node.js",
+    "ingilizce": "Node.js",
+    "hafta": 11,
+    "tanim": "JavaScript'in tarayıcı dışında, sunucuda çalışmasını sağlayan ortamdır.",
+    "ornek": "JS ile sunucuda dosya okur veya API sunucusu ayağa kaldırırsın."
   }
 ]
