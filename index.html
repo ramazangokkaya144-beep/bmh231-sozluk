@@ -6,6 +6,7 @@
   <title>BMH231 Kavram Sözlüğü – Ramazan Gökkaya</title>
   <meta name="description" content="BMH231 Web Programlama dersi için hazırlanmış kavram sözlüğü.">
   <link rel="stylesheet" href="stil.css">
+  <script src="betik.js" defer></script>
 </head>
 <body>
   <header>
@@ -16,54 +17,20 @@
   <div class="araclar">
     <label for="ara">Kelime ara:</label>
     <input type="search" id="ara">
-    <button type="button">Tümü</button>
-    <button type="button">Hafta 3</button>
-    <button type="button">Hafta 4</button>
-    <button type="button">Hafta 5</button>
-    <button type="button">Hafta 6</button>
-    <button type="button">Hafta 7</button>
-    <button type="button">Hafta 8</button>
-    <button type="button">Hafta 9</button>
-    <button type="button">Hafta 10</button>
-    <button type="button">Hafta 11</button>
+    <button type="button" data-hafta="tumu" class="secili">Tümü</button>
+    <button type="button" data-hafta="3">Hafta 3</button>
+    <button type="button" data-hafta="4">Hafta 4</button>
+    <button type="button" data-hafta="5">Hafta 5</button>
+    <button type="button" data-hafta="6">Hafta 6</button>
+    <button type="button" data-hafta="7">Hafta 7</button>
+    <button type="button" data-hafta="9">Hafta 9</button>
+    <button type="button" data-hafta="10">Hafta 10</button>
+    <button type="button" data-hafta="11">Hafta 11</button>
+    <button type="button" data-hafta="12">Hafta 12</button>
   </div>
   <main>
-    <article class="kart">
-      <h2>TLS <span class="ingilizce">Transport Layer Security</span></h2>
-      <p class="etiket">Hafta 3</p>
-      <p>İnternet üzerinden gönderilen verileri şifreleyerek istemci ile sunucu arasındaki iletişimin güvenli olmasını sağlayan protokoldür.</p>
-      <p class="ornek"><strong>Örnek:</strong> Bir web sitesine HTTPS ile bağlandığında, bağlantının güvenliğini TLS sağlar.</p>
-    </article>
-    <article class="kart">
-      <h2>DNS <span class="ingilizce">Domain Name System</span></h2>
-      <p class="etiket">Hafta 3</p>
-      <p>Alan adlarını bilgisayarların kullandığı IP adreslerine çeviren sistemdir.</p>
-      <p class="ornek"><strong>Örnek:</strong> google.com yazdığında DNS, bu alan adının hangi IP adresine karşılık geldiğini bulur.</p>
-    </article>
-    <article class="kart">
-      <h2>Git <span class="ingilizce">Git</span></h2>
-      <p class="etiket">Hafta 4</p>
-      <p>Kod değişikliklerini takip etmeyi ve proje geçmişini yönetmeyi sağlayan dağıtık sürüm kontrol sistemidir.</p>
-      <p class="ornek"><strong>Örnek:</strong> Bir program üzerinde çalışırken Git ile yaptığın değişiklikleri kaydedip önceki sürümlere dönebilirsin.</p>
-    </article>
-    <article class="kart">
-      <h2>Flexbox <span class="ingilizce">Flexible Box Layout</span></h2>
-      <p class="etiket">Hafta 5</p>
-      <p>CSS'te öğeleri bir satır veya sütun boyunca hizalamayı ve aralarında esnek boşluk bırakmayı sağlayan yerleşim yöntemidir.</p>
-      <p class="ornek"><strong>Örnek:</strong> <code>display: flex; justify-content: center;</code> koduyla kapsayıcı içindeki öğeleri yatay eksende ortalayabilirsin.</p>
-    </article>
-    <article class="kart">
-      <h2>DOM <span class="ingilizce">Document Object Model</span></h2>
-      <p class="etiket">Hafta 6</p>
-      <p>Tarayıcının HTML belgesini JavaScript ile erişilebilen ve değiştirilebilen nesnelerden oluşan bir ağaç yapısı olarak temsil etmesidir.</p>
-      <p class="ornek"><strong>Örnek:</strong> <code>document.querySelector('h1').textContent = 'Merhaba';</code> koduyla sayfadaki ilk h1 başlığının metnini değiştirebilirsin.</p>
-    </article>
-    <article class="kart">
-      <h2>React <span class="ingilizce">React</span></h2>
-      <p class="etiket">Hafta 9</p>
-      <p>Kullanıcı arayüzleri oluşturmak için kullanılan, bileşen tabanlı bir JavaScript kütüphanesidir.</p>
-      <p class="ornek"><strong>Örnek:</strong> Bir alışveriş sitesindeki ürün kartını React bileşeni olarak oluşturup farklı ürünler için tekrar kullanabilirsin.</p>
-    </article>
+    <p id="durum" aria-live="polite"></p>
+    <section id="kartlar"></section>
   </main>
   <footer>
     <p>BMH231 Web Programlama | Öğrenci No: 16008125019 | 2026</p>
