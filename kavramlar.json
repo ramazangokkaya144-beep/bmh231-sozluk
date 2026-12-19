@@ -198,5 +198,45 @@
     "hafta": 11,
     "tanim": "JavaScript'in tarayıcı dışında, sunucuda çalışmasını sağlayan ortamdır.",
     "ornek": "JS ile sunucuda dosya okur veya API sunucusu ayağa kaldırırsın."
+  },
+  {
+    "id": 26,
+    "terim": "Birincil anahtar",
+    "ingilizce": "Primary key",
+    "hafta": 12,
+    "tanim": "Veritabanı tablosundaki her kaydı benzersiz şekilde tanımlayan ve boş bırakılamayan alandır.",
+    "ornek": "Kullanicilar tablosundaki `id` sütunu her kullanıcıyı tekil olarak ayırır."
+  },
+  {
+    "id": 27,
+    "terim": "Yabancı anahtar",
+    "ingilizce": "Foreign key",
+    "hafta": 12,
+    "tanim": "Bir tablodaki alanın başka bir tablonun birincil anahtarına bağlanarak ilişki kurmasını sağlayan alandır.",
+    "ornek": "Siparisler tablosundaki `kullanici_id` alanı hangi müşterinin sipariş verdiğini gösterir."
+  },
+  {
+    "id": 28,
+    "terim": "NoSQL",
+    "ingilizce": "Not Only SQL",
+    "hafta": 12,
+    "tanim": "Sabit tablo şeması gerektirmeden belge, anahtar-değer veya grafik yapısıyla veri saklayan veritabanı türüdür.",
+    "ornek": "MongoDB gibi sistemlerde kullanıcı verileri esnek JSON benzeri belgeler halinde tutulur."
+  },
+  {
+    "id": 29,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "İstemci ile sunucu arasında veri taşımak için kullanılan, okunması kolay metin tabanlı veri biçimidir.",
+    "ornek": "API yanıtında `{\"ad\": \"Ali\", \"aktif\": true}` şeklinde yapılandırılmış veri döner."
+  },
+  {
+    "id": 30,
+    "terim": "await",
+    "ingilizce": "Await operator",
+    "hafta": 7,
+    "tanim": "JavaScript'te bir Promise sonuçlanana kadar `async` fonksiyonun yürütmesini bekleten operatördür.",
+    "ornek": "`const yanit = await fetch('/api/kullanicilar');` satırı istek tamamlanmadan alt satıra geçmez."
   }
 ]
