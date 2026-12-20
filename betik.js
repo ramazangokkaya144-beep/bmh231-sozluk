@@ -1,8 +1,10 @@
 let kavramlar = [];
+let secilenHafta = 'tumu';
 
 const durumEl = document.querySelector('#durum');
 const araEl = document.querySelector('#ara');
 const kapsayici = document.querySelector('#kartlar');
+const dugmeler = document.querySelectorAll('.araclar button');
 
 function kartlariCiz(liste) {
   kapsayici.replaceChildren();
@@ -42,9 +44,11 @@ function guncelle() {
   const metin = araEl.value.trim().toLocaleLowerCase('tr');
 
   const filtreli = kavramlar.filter(kavram => {
+    const haftaUygun = secilenHafta === 'tumu' || kavram.hafta === Number(secilenHafta);
     const terim = kavram.terim.toLocaleLowerCase('tr');
     const tanim = kavram.tanim.toLocaleLowerCase('tr');
-    return terim.includes(metin) || tanim.includes(metin);
+    const aramaUygun = terim.includes(metin) || tanim.includes(metin);
+    return haftaUygun && aramaUygun;
   });
 
   kartlariCiz(filtreli);
@@ -57,6 +61,15 @@ function guncelle() {
 }
 
 araEl.addEventListener('input', guncelle);
+
+dugmeler.forEach(dugme => {
+  dugme.addEventListener('click', () => {
+    secilenHafta = dugme.dataset.hafta;
+    dugmeler.forEach(d => d.classList.remove('secili'));
+    dugme.classList.add('secili');
+    guncelle();
+  });
+});
 
 async function kavramlariYukle() {
   durumEl.textContent = 'Kavramlar yükleniyor...';
