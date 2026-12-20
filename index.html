@@ -14,24 +14,34 @@
     <p>Bu sayfada Web Programlama dersinde öğrendiğim kavramlar var.</p>
     <p>Hazırlayan: Ramazan Gökkaya</p>
   </header>
-  <div class="araclar">
-    <label for="ara">Kelime ara:</label>
-    <input type="search" id="ara">
-    <button type="button" data-hafta="tumu" class="secili">Tümü</button>
-    <button type="button" data-hafta="3">Hafta 3</button>
-    <button type="button" data-hafta="4">Hafta 4</button>
-    <button type="button" data-hafta="5">Hafta 5</button>
-    <button type="button" data-hafta="6">Hafta 6</button>
-    <button type="button" data-hafta="7">Hafta 7</button>
-    <button type="button" data-hafta="9">Hafta 9</button>
-    <button type="button" data-hafta="10">Hafta 10</button>
-    <button type="button" data-hafta="11">Hafta 11</button>
-    <button type="button" data-hafta="12">Hafta 12</button>
-  </div>
+
   <main>
+    <section class="araclar" aria-label="Arama, süzgeç ve sıralama">
+      <label for="ara">Kelime ara:</label>
+      <input type="search" id="ara" placeholder="Terim veya tanım ara...">
+
+      <button type="button" data-hafta="tumu" class="secili">Tümü</button>
+      <button type="button" data-hafta="3">Hafta 3</button>
+      <button type="button" data-hafta="4">Hafta 4</button>
+      <button type="button" data-hafta="5">Hafta 5</button>
+      <button type="button" data-hafta="6">Hafta 6</button>
+      <button type="button" data-hafta="7">Hafta 7</button>
+      <button type="button" data-hafta="9">Hafta 9</button>
+      <button type="button" data-hafta="10">Hafta 10</button>
+      <button type="button" data-hafta="11">Hafta 11</button>
+      <button type="button" data-hafta="12">Hafta 12</button>
+
+      <label for="sirala">Sırala:</label>
+      <select id="sirala">
+        <option value="hafta">Haftaya göre</option>
+        <option value="alfabetik">Alfabetik (A–Z)</option>
+      </select>
+    </section>
+
     <p id="durum" aria-live="polite"></p>
-    <section id="kartlar"></section>
+    <section id="kartlar" aria-label="Kavram kartları"></section>
   </main>
+
   <footer>
     <p>BMH231 Web Programlama | Öğrenci No: 16008125019 | 2026</p>
   </footer>

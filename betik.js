@@ -3,6 +3,7 @@ let secilenHafta = 'tumu';
 
 const durumEl = document.querySelector('#durum');
 const araEl = document.querySelector('#ara');
+const sirala = document.querySelector('#sirala');
 const kapsayici = document.querySelector('#kartlar');
 const dugmeler = document.querySelectorAll('.araclar button');
 
@@ -51,6 +52,12 @@ function guncelle() {
     return haftaUygun && aramaUygun;
   });
 
+  if (sirala.value === 'alfabetik') {
+    filtreli.sort((a, b) => a.terim.localeCompare(b.terim, 'tr'));
+  } else {
+    filtreli.sort((a, b) => a.hafta - b.hafta || a.terim.localeCompare(b.terim, 'tr'));
+  }
+
   kartlariCiz(filtreli);
 
   if (filtreli.length === 0) {
@@ -61,6 +68,7 @@ function guncelle() {
 }
 
 araEl.addEventListener('input', guncelle);
+sirala.addEventListener('change', guncelle);
 
 dugmeler.forEach(dugme => {
   dugme.addEventListener('click', () => {
