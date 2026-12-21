@@ -9,7 +9,26 @@ body {
 .araclar {
   display: flex;
   flex-wrap: wrap;   /* sığmazsa alt satıra */
+  align-items: center;
   gap: 8px;
+  margin-bottom: 16px;
+}
+
+.siralama {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+button {
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.secili {
+  background: #1d4ed8;
+  color: white;
+  border-color: #1d4ed8;
 }
 
 #kartlar {
@@ -25,6 +44,16 @@ body {
   padding: 16px;
 }
 
+.kart h2 { margin: 0 0 8px; }
+.kart p { margin: 8px 0; }
+
+.ingilizce {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: normal;
+  color: #555;
+}
+
 .etiket {
   display: inline-block;
   background: #1d4ed8;
@@ -33,10 +62,10 @@ body {
   border-radius: 4px;
 }
 
-.secili {
-  background: #1d4ed8;
-  color: white;
-  border-color: #1d4ed8;
+.ornek {
+  background: #f3f4f6;
+  padding: 8px;
+  border-radius: 4px;
 }
 
 code { overflow-wrap: anywhere; }  /* uzun kod sığmazsa alt satıra bölünsün */
