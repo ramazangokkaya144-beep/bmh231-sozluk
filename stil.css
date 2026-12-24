@@ -66,6 +66,7 @@ button {
   background: #f3f4f6;
   padding: 8px;
   border-radius: 4px;
+  overflow-wrap: anywhere;
 }
 
 code { overflow-wrap: anywhere; }  /* uzun kod sığmazsa alt satıra bölünsün */
